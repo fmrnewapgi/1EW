@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contenedor{
+    margin: 200px auto;
+    display: flex;
+  
+    justify-content:center;
+   
+}
+
+.caja1{
+    background-color: orange;
+}
+.caja2{
+    background-color: yellow;
+}
+.caja3{
+    background-color: aqua;
+}
+.caja4{
+    background-color: blue;
+}
+.caja5{
+    background-color: darkblue;
+}
+.caja6{
+    background-color: darkslateblue;
+}
+
+div{
+    width: 200px;
+    height: 200px;
+}
+ul{
+    text-align: center;
+    margin-top: 10px;
+}
+li{
+    margin: 20px;
+    display: inline;
+}
+a:link{
+    color: greenyellow;
+}
+a:visited{
+    color: purple;
+}
+a:active{
+    color: red;
+}

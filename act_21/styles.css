@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+width: 80vw;
+height: 70vh;
+background-color: gainsboro;
+margin: auto;
+}
+.m1{
+    width: 60vw;
+height: 30vh;
+background-color: violet;
+}
+.m2{
+    width: 20vw;
+height: 30vh;
+background-color: greenyellow;
+}
+.m3{
+    width: 80vw;
+height: 10vh;
+background-color: red;
+}

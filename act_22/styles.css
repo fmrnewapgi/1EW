@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cont{
+    border: solid 0.1vw black;
+    width: 90vw;
+    height: 100vh;
+    margin: 5vw auto;
+    display: flex;
+}
+.nombre{
+background-color: fuchsia;
+margin: 1vw;
+padding: 0.5vw;
+}
